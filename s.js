@@ -288,6 +288,68 @@ Se você, meu amorzinho, fosse o meu namorado,
 não cansaria nunca de te amar.
 Stevoonie☆`
     },
+    {
+        id: 11,
+        titulo: "Sexo escuro",
+        corpo: `Sexo escuro
+
+Perante a escuridão deserta
+Para um carro na espreita
+Nada é visível
+Nada é falável
+Apenas gemidos saindo do porta-malas.
+
+(Barulho de cinto ao se abrir).
+(Corujas cantando).
+
+-Posso?
+-Haha, não sei… 
+-Tem certeza?
+-Talvez de roupa íntima?
+- Já sei no que vai dar.
+
+Em meio a beijos e a sarros
+os espíritos rodeiam os amassos
+
+De repente: 
+-AHHH! ENTROU! Caralho, que dor.
+-Desculpe, deixa eu tentar mudar o foco da dor…
+
+Então o sexo para e as almas se sentam.
+
+-Isso é tão interessante.
+-O que?
+-Tudo. A escuridão, você…
+
+As almas se aproximam.
+
+-As cartas me trouxeram aqui.
+-As almas também.
+
+(A porta do carro se abre e o sexo continua)
+
+Em meio a tanto prazer, 
+um espírito selvagem toma conta do cordeiro
+transformando-o em um ínfimo lobo bestial.
+
+-Sabe por que os homens preferem homens?
+-Porque são homens.
+-Isso, os homens sabem exatamente onde sentem prazer.
+
+Seu ataque não cessa
+até que…
+
+-Ohh g****
+- Quer que eu beba?
+-Não.
+As roupas voltam para os corpos
+e o carro acelera na pista.
+
+-Meu spotify está todo zuado.
+-Tem Doja Cat?
+
+Stevoonie☆`
+    },
 ];
 
 // --- 2. BANCO DE DADOS DAS CARTAS ---
